@@ -1,5 +1,5 @@
-a = 30
-b = 20
+a = 60
+b = 27
 print("Before swapping:")
 print("a =", a, "b =", b)
 a, b = b, a
